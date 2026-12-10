@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grand Horizon Hotel – Luxury Stays & Unforgettable Experiences</title>
+  <meta name="description" content="Grand Horizon Hotel offers luxurious accommodations, world-class dining, and exceptional service. Discover our premium rooms and suites and book your stay today." />
+  <meta name="keywords" content="luxury hotel, Grand Horizon Hotel, hotel rooms, hotel suites, hotel booking, accommodations" />
+  <meta property="og:title" content="Grand Horizon Hotel – Luxury Stays" />
+  <meta property="og:description" content="Experience the pinnacle of luxury hospitality at Grand Horizon Hotel." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='50' fill='%230d1b2a'/><text y='.9em' font-size='60' x='50%' text-anchor='middle' fill='%23c9a84c' font-family='Georgia'>G</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- =========================================
+     HEADER
+     ========================================= -->
+<header id="main-header">
+  <div class="container">
+    <div class="header-inner">
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="Grand Horizon Hotel Home">
+        <div class="logo-icon">GH</div>
+        <div class="logo-text">
+          <span class="logo-name">Grand Horizon</span>
+          <span class="logo-tagline">Luxury Hotel &amp; Resort</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="rooms.html">Rooms &amp; Suites</a>
+        <a href="about.html">About</a>
+        <a href="booking.html">Reservations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- CTA -->
+      <div class="header-cta">
+        <span class="header-phone">
+          <i class="fas fa-phone-alt" style="color:var(--gold);font-size:12px;"></i>
+          <!-- UPDATE: Replace with real phone number -->
+          +251 956 037 886
+        </span>
+        <a href="booking.html" class="btn btn-primary">
+          <i class="fas fa-calendar-check"></i> Book Now
+        </a>
+      </div>
+
+      <!-- Mobile Toggle -->
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav Overlay -->
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a href="index.html">Home</a>
+  <a href="rooms.html">Rooms &amp; Suites</a>
+  <a href="about.html">About Us</a>
+  <a href="booking.html">Reservations</a>
+  <a href="contact.html">Contact</a>
+  <a href="booking.html" class="btn btn-primary">Book Now</a>
+</nav>
+
+<!-- =========================================
+     HERO
+     ========================================= -->
+<section class="hero" aria-label="Hotel hero banner">
+  <!-- Slideshow -->
+  <div class="hero-slides">
+    <div class="hero-slide" aria-hidden="true"></div>
+    <div class="hero-slide" aria-hidden="true"></div>
+    <div class="hero-slide" aria-hidden="true"></div>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <!-- Content -->
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-stars" aria-label="5-star hotel">
+        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+      </div>
+      <span class="hero-eyebrow">Welcome to Grand Horizon Hotel</span>
+      <h1 class="hero-title">
+        Where Luxury<br>
+        Meets <em>Elegance</em>
+      </h1>
+      <p class="hero-desc">
+        Experience world-class hospitality in the heart of the city.
+        Every detail crafted for your comfort, every moment designed
+        to be unforgettable.
+      </p>
+      <div class="hero-actions">
+        <a href="rooms.html" class="btn btn-primary">
+          <i class="fas fa-bed"></i> Explore Rooms
+        </a>
+        <a href="booking.html" class="btn btn-outline">
+          <i class="fas fa-calendar-alt"></i> Book Your Stay
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide Indicators -->
+  <div class="hero-indicators" role="tablist" aria-label="Slideshow navigation">
+    <div class="hero-dot" role="tab" aria-label="Slide 1"></div>
+    <div class="hero-dot" role="tab" aria-label="Slide 2"></div>
+    <div class="hero-dot" role="tab" aria-label="Slide 3"></div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="scroll-arrow" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 5v14M5 12l7 7 7-7"/>
+    </svg>
+    <span>Scroll</span>
+  </div>
+
+  <!-- Quick Booking Bar -->
+  <div class="hero-booking-bar">
+    <div class="container">
+      <form id="quick-book-form" class="booking-bar-inner" novalidate>
+        <div class="bar-field">
+          <span class="bar-label">Check In</span>
+          <input type="date" id="bar-checkin" name="checkin" aria-label="Check-in date" />
+        </div>
+        <div class="bar-field">
+          <span class="bar-label">Check Out</span>
+          <input type="date" id="bar-checkout" name="checkout" aria-label="Check-out date" />
+        </div>
+        <div class="bar-field">
+          <span class="bar-label">Guests</span>
+          <select id="bar-guests" name="guests" aria-label="Number of guests">
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5+ Guests</option>
+          </select>
+        </div>
+        <div class="bar-field">
+          <span class="bar-label">Room Type</span>
+          <select name="room" aria-label="Room type">
+            <option value="">Any Room</option>
+            <option value="standard">Standard Room</option>
+            <option value="deluxe">Deluxe Room</option>
+            <option value="executive">Executive Suite</option>
+            <option value="family">Family Room</option>
+          </select>
+        </div>
+        <button type="submit" class="bar-submit">
+          <i class="fas fa-search"></i> Check Availability
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     EXPERIENCE STRIP
+     ========================================= -->
+<section class="experience-strip" aria-label="Hotel highlights">
+  <div class="container">
+    <div class="strip-items">
+      <div class="strip-item fade-up">
+        <div class="strip-icon"><i class="fas fa-award"></i></div>
+        <div class="strip-text">
+          <strong>Award-Winning Service</strong>
+          <span>Recognized for excellence</span>
+        </div>
+      </div>
+      <div class="strip-item fade-up delay-1">
+        <div class="strip-icon"><i class="fas fa-concierge-bell"></i></div>
+        <div class="strip-text">
+          <strong>24/7 Concierge</strong>
+          <span>Always at your service</span>
+        </div>
+      </div>
+      <div class="strip-item fade-up delay-2">
+        <div class="strip-icon"><i class="fas fa-utensils"></i></div>
+        <div class="strip-text">
+          <strong>Fine Dining</strong>
+          <span>Exquisite culinary experiences</span>
+        </div>
+      </div>
+      <div class="strip-item fade-up delay-3">
+        <div class="strip-icon"><i class="fas fa-shield-alt"></i></div>
+        <div class="strip-text">
+          <strong>Secure &amp; Comfortable</strong>
+          <span>Your peace of mind matters</span>
+        </div>
+      </div>
+      <div class="strip-item fade-up delay-4">
+        <div class="strip-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div class="strip-text">
+          <strong>Prime Location</strong>
+          <span>Heart of the city</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     ABOUT / WELCOME
+     ========================================= -->
+<section class="about-section" id="about" aria-labelledby="about-heading">
+  <div class="container">
+    <div class="about-grid">
+      <!-- Images -->
+      <div class="about-image-stack fade-up">
+        <img
+          class="about-img-main"
+          src="https://images.unsplash.com/photo-1596436889106-be35e843f974?w=800&q=80"
+          alt="Grand Horizon Hotel elegant lobby interior"
+          loading="lazy"
+        />
+        <img
+          class="about-img-accent"
+          src="https://images.unsplash.com/photo-1631049552057-403cdb8f0658?w=400&q=80"
+          alt="Hotel room with luxury bedding"
+          loading="lazy"
+        />
+        <div class="about-badge">
+          <span class="number" data-count="15" data-suffix="+">15+</span>
+          <span class="label">Years of<br>Excellence</span>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="about-content">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title" id="about-heading">
+          A Legacy of Luxury<br>Hospitality
+        </h2>
+        <p class="about-desc">
+          Grand Horizon Hotel has been a beacon of refined luxury and warm hospitality.
+          Nestled in a prime location, our hotel combines timeless elegance with modern
+          comfort to create an experience that transcends the ordinary.
+        </p>
+        <p class="about-desc" style="margin-top:-8px;">
+          From our meticulously appointed rooms and suites to our award-winning restaurant,
+          every aspect of Grand Horizon is designed with your comfort and delight in mind.
+          <!-- UPDATE: Replace with real hotel history and story -->
+        </p>
+        <div class="about-stats">
+          <div class="stat-item fade-up">
+            <span class="stat-number" data-count="120" data-suffix="+">120+</span>
+            <span class="stat-label">Luxury Rooms</span>
+          </div>
+          <div class="stat-item fade-up delay-1">
+            <span class="stat-number" data-count="98" data-suffix="%">98%</span>
+            <span class="stat-label">Guest Satisfaction</span>
+          </div>
+          <div class="stat-item fade-up delay-2">
+            <span class="stat-number" data-count="50000" data-suffix="+">50,000+</span>
+            <span class="stat-label">Happy Guests</span>
+          </div>
+          <div class="stat-item fade-up delay-3">
+            <span class="stat-number" data-count="12" data-suffix="">12</span>
+            <span class="stat-label">Awards Won</span>
+          </div>
+        </div>
+        <a href="about.html" class="btn btn-outline-dark fade-up">
+          <i class="fas fa-arrow-right"></i> Discover Our Story
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     FEATURED ROOMS
+     ========================================= -->
+<section class="rooms-section" id="rooms" aria-labelledby="rooms-heading">
+  <div class="container">
+    <div class="rooms-header fade-up">
+      <span class="section-label">Accommodations</span>
+      <h2 class="section-title" id="rooms-heading">Our Rooms &amp; Suites</h2>
+      <p class="section-subtitle">
+        Each room is a sanctuary designed with meticulous attention to detail,
+        offering the perfect blend of comfort and luxury.
+      </p>
+    </div>
+
+    <div class="rooms-grid">
+
+      <!-- Room 1: Standard -->
+      <div class="room-card fade-up" data-category="standard">
+        <div class="room-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80"
+            alt="Standard Room with queen bed and city view"
+            loading="lazy"
+          />
+          <span class="room-badge">Standard</span>
+        </div>
+        <div class="room-card-body">
+          <h3 class="room-name">Standard Room</h3>
+          <p class="room-desc">A beautifully appointed room featuring contemporary décor, premium bedding, and modern amenities for a comfortable stay.</p>
+          <div class="room-meta">
+            <span class="room-meta-item">
+              <i class="fas fa-bed" style="color:var(--gold)"></i> Queen Bed
+            </span>
+            <span class="room-meta-item">
+              <i class="fas fa-user-friends" style="color:var(--gold)"></i> 2 Guests
+            </span>
+            <span class="room-meta-item">
+              <i class="fas fa-ruler-combined" style="color:var(--gold)"></i> 28 m²
+            </span>
+          </div>
+          <div class="room-amenities">
+            <span class="amenity-tag">Free Wi-Fi</span>
+            <span class="amenity-tag">Air Conditioning</span>
+            <span class="amenity-tag">Flat-Screen TV</span>
+            <span class="amenity-tag">Mini Bar</span>
+          </div>
+          <div class="room-price-row">
+            <div class="room-price">
+              <span class="price-demo">Demo Price</span>
+              <span class="price-amount">$120 <span class="price-night">/ night</span></span>
+            </div>
+            <div class="room-actions">
+              <a href="rooms.html#standard" class="btn btn-gold-outline" style="padding:9px 16px;">Details</a>
+              <button class="btn btn-primary" data-book-room="standard" style="padding:9px 16px;">Book</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room 2: Deluxe -->
+      <div class="room-card fade-up delay-1" data-category="deluxe">
+        <div class="room-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&q=80"
+            alt="Deluxe Room with king bed and premium furnishings"
+            loading="lazy"
+          />
+          <span class="room-badge" style="background:var(--navy);color:var(--gold);">Deluxe</span>
+        </div>
+        <div class="room-card-body">
+          <h3 class="room-name">Deluxe Room</h3>
+          <p class="room-desc">Spacious and elegantly decorated with premium furnishings, offering stunning city or garden views and upgraded amenities.</p>
+          <div class="room-meta">
+            <span class="room-meta-item">
+              <i class="fas fa-bed" style="color:var(--gold)"></i> King Bed
+            </span>
+            <span class="room-meta-item">
+              <i class="fas fa-user-friends" style="color:var(--gold)"></i> 2 Guests
+            </span>
+            <span class="room-meta-item">
+              <i class="fas fa-ruler-combined" style="color:var(--gold)"></i> 38 m²
+            </span>
+          </div>
+          <div class="room-amenities">
+            <span class="amenity-tag">Free Wi-Fi</span>
+            <span class="amenity-tag">Bathtub</span>
+            <span class="amenity-tag">Room Service</span>
+            <span class="amenity-tag">City View</span>
+          </div>
+          <div class="room-price-row">
+            <div class="room-price">
+              <span class="price-demo">Demo Price</span>
+              <span class="price-amount">$180 <span class="price-night">/ night</span></span>
+            </div>
+            <div class="room-actions">
+              <a href="rooms.html#deluxe" class="btn btn-gold-outline" style="padding:9px 16px;">Details</a>
+              <button class="btn btn-primary" data-book-room="deluxe" style="padding:9px 16px;">Book</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room 3: Executive Suite -->
+      <div class="room-card fade-up delay-2" data-category="executive">
+        <div class="room-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80"
+            alt="Executive Suite with separate living area and panoramic view"
+            loading="lazy"
+          />
+          <span class="room-badge" style="background:var(--gold-dark);">Suite</span>
+        </div>
+        <div class="room-card-body">
+          <h3 class="room-name">Executive Suite</h3>
+          <p class="room-desc">Our signature suite features a separate living area, panoramic views, and exclusive amenities for the most discerning travelers.</p>
+          <div class="room-meta">
+            <span class="room-meta-item">
+              <i class="fas fa-bed" style="color:var(--gold)"></i> King Bed
+            </span>
+            <span class="room-meta-item">
+              <i class="fas fa-user-friends" style="color:var(--gold)"></i> 2 Guests
+            </span>
+            <span class="room-meta-item">
+              <i class="fas fa-ruler-combined" style="color:var(--gold)"></i> 65 m²
+            </span>
+          </div>
+          <div class="room-amenities">
+            <span class="amenity-tag">Lounge Area</span>
+            <span class="amenity-tag">Jacuzzi</span>
+            <span class="amenity-tag">Butler Service</span>
+            <span class="amenity-tag">Premium Bar</span>
+          </div>
+          <div class="room-price-row">
+            <div class="room-price">
+              <span class="price-demo">Demo Price</span>
+              <span class="price-amount">$320 <span class="price-night">/ night</span></span>
+            </div>
+            <div class="room-actions">
+              <a href="rooms.html#executive" class="btn btn-gold-outline" style="padding:9px 16px;">Details</a>
+              <button class="btn btn-primary" data-book-room="executive" style="padding:9px 16px;">Book</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room 4: Family Room -->
+      <div class="room-card fade-up delay-3" data-category="family">
+        <div class="room-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=600&q=80"
+            alt="Family Room with multiple beds and spacious layout"
+            loading="lazy"
+          />
+          <span class="room-badge" style="background:#2d6a4f;color:white;">Family</span>
+        </div>
+        <div class="room-card-body">
+          <h3 class="room-name">Family Room</h3>
+          <p class="room-desc">Perfectly designed for families, featuring interconnected rooms, child-friendly amenities, and plenty of space for everyone.</p>
+          <div class="room-meta">
+            <span class="room-meta-item">
+              <i class="fas fa-bed" style="color:var(--gold)"></i> 2 Double Beds
+            </span>
+            <span class="room-meta-item">
+              <i class="fas fa-user-friends" style="color:var(--gold)"></i> Up to 4
+            </span>
+            <span class="room-meta-item">
+              <i class="fas fa-ruler-combined" style="color:var(--gold)"></i> 55 m²
+            </span>
+          </div>
+          <div class="room-amenities">
+            <span class="amenity-tag">Kids Menu</span>
+            <span class="amenity-tag">Extra Beds</span>
+            <span class="amenity-tag">Game Console</span>
+            <span class="amenity-tag">Kitchenette</span>
+          </div>
+          <div class="room-price-row">
+            <div class="room-price">
+              <span class="price-demo">Demo Price</span>
+              <span class="price-amount">$250 <span class="price-night">/ night</span></span>
+            </div>
+            <div class="room-actions">
+              <a href="rooms.html#family" class="btn btn-gold-outline" style="padding:9px 16px;">Details</a>
+              <button class="btn btn-primary" data-book-room="family" style="padding:9px 16px;">Book</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-40 fade-up">
+      <a href="rooms.html" class="btn btn-outline-dark">
+        <i class="fas fa-th-large"></i> View All Rooms &amp; Suites
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     AMENITIES
+     ========================================= -->
+<section class="amenities-section" id="amenities" aria-labelledby="amenities-heading">
+  <div class="container">
+    <div class="amenities-header fade-up">
+      <span class="section-label" style="color:var(--gold);">Hotel Facilities</span>
+      <h2 class="section-title light" id="amenities-heading">World-Class Amenities</h2>
+      <p class="section-subtitle light">
+        Every facility at Grand Horizon is thoughtfully designed to elevate your stay.
+        <!-- Note: Mark as "Demo" any facility not yet confirmed with the hotel owner -->
+      </p>
+    </div>
+
+    <div class="amenities-grid">
+      <div class="amenity-card fade-up">
+        <span class="amenity-icon">📶</span>
+        <h3 class="amenity-name">Free Wi-Fi</h3>
+        <p class="amenity-desc">High-speed wireless internet throughout the property</p>
+      </div>
+      <div class="amenity-card fade-up delay-1">
+        <span class="amenity-icon">🍽️</span>
+        <h3 class="amenity-name">Restaurant</h3>
+        <p class="amenity-desc">Fine dining with locally inspired cuisine</p>
+        <span class="amenity-demo-tag">Demo Placeholder</span>
+      </div>
+      <div class="amenity-card fade-up delay-2">
+        <span class="amenity-icon">🛎️</span>
+        <h3 class="amenity-name">Room Service</h3>
+        <p class="amenity-desc">24-hour in-room dining service</p>
+        <span class="amenity-demo-tag">Demo Placeholder</span>
+      </div>
+      <div class="amenity-card fade-up delay-3">
+        <span class="amenity-icon">🅿️</span>
+        <h3 class="amenity-name">Free Parking</h3>
+        <p class="amenity-desc">Secure on-site parking for all guests</p>
+        <span class="amenity-demo-tag">Demo Placeholder</span>
+      </div>
+      <div class="amenity-card fade-up delay-1">
+        <span class="amenity-icon">🏊</span>
+        <h3 class="amenity-name">Swimming Pool</h3>
+        <p class="amenity-desc">Outdoor heated pool with sun deck</p>
+        <span class="amenity-demo-tag">Demo Placeholder</span>
+      </div>
+      <div class="amenity-card fade-up delay-2">
+        <span class="amenity-icon">💼</span>
+        <h3 class="amenity-name">Conference Rooms</h3>
+        <p class="amenity-desc">Fully equipped meeting and event facilities</p>
+        <span class="amenity-demo-tag">Demo Placeholder</span>
+      </div>
+      <div class="amenity-card fade-up delay-3">
+        <span class="amenity-icon">✈️</span>
+        <h3 class="amenity-name">Airport Transfer</h3>
+        <p class="amenity-desc">Comfortable private transfers on request</p>
+        <span class="amenity-demo-tag">Demo Placeholder</span>
+      </div>
+      <div class="amenity-card fade-up delay-4">
+        <span class="amenity-icon">👔</span>
+        <h3 class="amenity-name">Laundry Service</h3>
+        <p class="amenity-desc">Same-day laundry and dry cleaning</p>
+        <span class="amenity-demo-tag">Demo Placeholder</span>
+      </div>
+      <div class="amenity-card fade-up">
+        <span class="amenity-icon">🕐</span>
+        <h3 class="amenity-name">24hr Reception</h3>
+        <p class="amenity-desc">Our team is always ready to assist you</p>
+      </div>
+      <div class="amenity-card fade-up delay-1">
+        <span class="amenity-icon">🧖</span>
+        <h3 class="amenity-name">Spa &amp; Wellness</h3>
+        <p class="amenity-desc">Rejuvenating spa treatments and therapies</p>
+        <span class="amenity-demo-tag">Demo Placeholder</span>
+      </div>
+      <div class="amenity-card fade-up delay-2">
+        <span class="amenity-icon">🏋️</span>
+        <h3 class="amenity-name">Fitness Center</h3>
+        <p class="amenity-desc">State-of-the-art gym open daily</p>
+        <span class="amenity-demo-tag">Demo Placeholder</span>
+      </div>
+      <div class="amenity-card fade-up delay-3">
+        <span class="amenity-icon">🍷</span>
+        <h3 class="amenity-name">Bar &amp; Lounge</h3>
+        <p class="amenity-desc">Curated cocktails and premium beverages</p>
+        <span class="amenity-demo-tag">Demo Placeholder</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     GUEST EXPERIENCE / TESTIMONIALS
+     ========================================= -->
+<section class="experience-section" id="experience" aria-labelledby="experience-heading">
+  <div class="container">
+    <div class="experience-layout">
+      <div class="experience-left fade-up">
+        <span class="section-label">Guest Reviews</span>
+        <h2 class="section-title" id="experience-heading">What Our Guests Say</h2>
+        <div class="experience-quote-block">
+          <p class="experience-quote">
+            "The stay was simply magnificent. Every detail was thought of, from the
+            exquisite room décor to the outstanding restaurant. Truly a hotel that
+            understands luxury."
+          </p>
+          <div class="testimonial-author" style="margin-top:0;">
+            <img
+              class="author-avatar"
+              src="https://randomuser.me/api/portraits/women/44.jpg"
+              alt="Sarah M."
+              loading="lazy"
+            />
+            <div>
+              <span class="author-name">Sarah M.</span>
+              <span class="author-country" style="display:block;">United Kingdom</span>
+            </div>
+          </div>
+        </div>
+        <a href="booking.html" class="btn btn-primary">
+          <i class="fas fa-heart"></i> Experience It Yourself
+        </a>
+      </div>
+
+      <div class="testimonial-slider">
+        <div class="testimonial-card fade-up delay-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "From check-in to check-out, everything was flawless. The staff went above
+            and beyond to make our anniversary special. We'll absolutely return."
+          </p>
+          <div class="testimonial-author">
+            <img
+              class="author-avatar"
+              src="https://randomuser.me/api/portraits/men/32.jpg"
+              alt="James K."
+              loading="lazy"
+            />
+            <div>
+              <span class="author-name">James K.</span>
+              <span class="author-country">Australia</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up delay-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "The executive suite was breathtaking. The view, the service, the food —
+            everything was world-class. Grand Horizon truly lives up to its name."
+          </p>
+          <div class="testimonial-author">
+            <img
+              class="author-avatar"
+              src="https://randomuser.me/api/portraits/women/68.jpg"
+              alt="Amara N."
+              loading="lazy"
+            />
+            <div>
+              <span class="author-name">Amara N.</span>
+              <span class="author-country">Nigeria</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up delay-3">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "Travelled with my family and the kids were so well looked after. The family
+            room was huge and the staff were incredibly friendly. Highly recommended!"
+          </p>
+          <div class="testimonial-author">
+            <img
+              class="author-avatar"
+              src="https://randomuser.me/api/portraits/men/58.jpg"
+              alt="David L."
+              loading="lazy"
+            />
+            <div>
+              <span class="author-name">David L.</span>
+              <span class="author-country">Canada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     GALLERY
+     ========================================= -->
+<section class="gallery-section" id="gallery" aria-labelledby="gallery-heading">
+  <div class="container">
+    <div class="gallery-header fade-up">
+      <span class="section-label" style="color:var(--gold);">Photo Gallery</span>
+      <h2 class="section-title light" id="gallery-heading">A Glimpse of Grand Horizon</h2>
+      <p class="section-subtitle light">Explore our stunning spaces — click any image to view full size.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item fade-up">
+        <img
+          src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&q=80"
+          alt="Hotel exterior — Grand Horizon Hotel"
+          loading="lazy"
+        />
+        <div class="gallery-overlay">
+          <span class="gallery-label">Hotel Exterior</span>
+        </div>
+      </div>
+      <div class="gallery-item fade-up delay-1">
+        <img
+          src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80"
+          alt="Luxury guest room with premium bedding"
+          loading="lazy"
+        />
+        <div class="gallery-overlay">
+          <span class="gallery-label">Guest Room</span>
+        </div>
+      </div>
+      <div class="gallery-item fade-up delay-2">
+        <img
+          src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80"
+          alt="Executive suite bedroom"
+          loading="lazy"
+        />
+        <div class="gallery-overlay">
+          <span class="gallery-label">Executive Suite</span>
+        </div>
+      </div>
+      <div class="gallery-item fade-up delay-3">
+        <img
+          src="https://images.unsplash.com/photo-1596436889106-be35e843f974?w=900&q=80"
+          alt="Hotel lobby and reception area"
+          loading="lazy"
+        />
+        <div class="gallery-overlay">
+          <span class="gallery-label">Grand Lobby</span>
+        </div>
+      </div>
+      <div class="gallery-item fade-up delay-1">
+        <img
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80"
+          alt="Hotel fine dining restaurant"
+          loading="lazy"
+        />
+        <div class="gallery-overlay">
+          <span class="gallery-label">Restaurant</span>
+        </div>
+      </div>
+      <div class="gallery-item fade-up delay-2">
+        <img
+          src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?w=600&q=80"
+          alt="Hotel outdoor swimming pool"
+          loading="lazy"
+        />
+        <div class="gallery-overlay">
+          <span class="gallery-label">Pool Deck</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-40 fade-up">
+      <a href="rooms.html" class="btn btn-outline" style="color:var(--white);border-color:rgba(255,255,255,0.4);">
+        <i class="fas fa-images"></i> View All Photos
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <span id="lightbox-close" class="lightbox-close" aria-label="Close">✕</span>
+  <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+</div>
+
+<!-- =========================================
+     LOCATION
+     ========================================= -->
+<section class="location-section" id="location" aria-labelledby="location-heading">
+  <div class="container">
+    <div class="text-center mb-40 fade-up">
+      <span class="section-label">Find Us</span>
+      <h2 class="section-title" id="location-heading">Our Location</h2>
+      <p class="section-subtitle">Conveniently located in the heart of the city, close to major attractions, business districts, and transport links.</p>
+    </div>
+
+    <div class="location-grid">
+      <!-- Map -->
+      <div class="map-container fade-up">
+        <!-- UPDATE: Replace the iframe src with actual Google Maps embed URL for the hotel -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50000!2d-73.985!3d40.758!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ1JzI0LjQiTiA3M8KwNTknMDcuMiJX!5e0!3m2!1sen!2sus!4v1700000000000"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Grand Horizon Hotel location map"
+        ></iframe>
+        <!-- Demo notice — the map shows a placeholder location -->
+      </div>
+
+      <!-- Contact Info -->
+      <div class="location-info fade-up delay-2">
+        <span class="section-label">Contact Us</span>
+        <h3 class="section-title" style="font-size:1.8rem;">Get In Touch</h3>
+
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <span class="contact-label">Address</span>
+              <span class="contact-value">
+                <!-- UPDATE: Replace with real hotel address -->
+                123 Grand Avenue, City Center<br>
+                Your City, State 00000
+              </span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">
+                <!-- UPDATE: Replace with real phone number -->
+                <a href="tel:+251956037886">+251 956 037 886</a>
+              </span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">
+                <!-- UPDATE: Replace with real email -->
+                <a href="mailto:eliasshumuyeela@gmail.com">eliasshumuyeela@gmail.com</a>
+              </span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-telegram-plane"></i></div>
+            <div>
+              <span class="contact-label">Telegram</span>
+              <span class="contact-value">
+                <a href="https://t.me/Ella_DMME" target="_blank" rel="noopener" style="color:#29a8eb;">@Ella_DMME</a>
+              </span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-telegram-plane"></i></div>
+            <div>
+              <span class="contact-label">Telegram</span>
+              <span class="contact-value">
+                <a href="https://t.me/Ella_DMME" target="_blank" rel="noopener" style="color:#29a8eb;">@Ella_DMME</a>
+              </span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <span class="contact-label">WhatsApp</span>
+              <span class="contact-value">
+                <!-- UPDATE: Replace 1234567890 with real WhatsApp number -->
+                <a href="https://wa.me/251956037886" target="_blank" rel="noopener">Chat on WhatsApp</a>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <!-- UPDATE: Replace # with real social media URLs -->
+          <a href="#" class="social-link" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter" target="_blank" rel="noopener"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="TripAdvisor" target="_blank" rel="noopener"><i class="fab fa-tripadvisor"></i></a>
+        </div>
+
+        <a href="contact.html" class="btn btn-primary mt-24">
+          <i class="fas fa-paper-plane"></i> Send a Message
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     CTA BANNER
+     ========================================= -->
+<section style="padding:80px 0;background:var(--navy);position:relative;overflow:hidden;" aria-label="Call to action">
+  <div style="position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1600&q=70');background-size:cover;background-position:center;opacity:0.12;" aria-hidden="true"></div>
+  <div class="container text-center" style="position:relative;z-index:1;">
+    <div class="fade-up">
+      <span class="section-label" style="color:var(--gold);">Special Offer</span>
+      <h2 class="section-title light" style="margin-bottom:16px;">Ready for an Unforgettable Stay?</h2>
+      <p class="section-subtitle light" style="margin:0 auto 40px;">
+        Submit a booking inquiry today and our reservations team will reach out
+        with the best available options for your dates.
+      </p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="booking.html" class="btn btn-primary">
+          <i class="fas fa-calendar-check"></i> Send Booking Inquiry
+        </a>
+        <a href="rooms.html" class="btn btn-outline">
+          <i class="fas fa-bed"></i> Browse All Rooms
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     FOOTER
+     ========================================= -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-top">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div>
+          <span class="footer-logo-name">Grand Horizon Hotel</span>
+          <span class="footer-logo-tag">Luxury Hotel &amp; Resort</span>
+        </div>
+        <p class="footer-brand-desc">
+          Where every stay becomes a cherished memory. Experience the finest in luxury
+          hospitality with world-class service and elegantly appointed accommodations.
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="footer-social" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer-social" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+          <a href="#" class="footer-social" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="footer-col-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+          <li><a href="booking.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Rooms -->
+      <div>
+        <h4 class="footer-col-title">Accommodations</h4>
+        <ul class="footer-links">
+          <li><a href="rooms.html#standard">Standard Room</a></li>
+          <li><a href="rooms.html#deluxe">Deluxe Room</a></li>
+          <li><a href="rooms.html#executive">Executive Suite</a></li>
+          <li><a href="rooms.html#family">Family Room</a></li>
+          <li><a href="rooms.html">View All Rooms</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="footer-col-title">Contact</h4>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>123 Grand Avenue, City Center</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+251956037886">+251 956 037 886</a>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:eliasshumuyeela@gmail.com">eliasshumuyeela@gmail.com</a>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fab fa-telegram-plane"></i>
+            <a href="https://t.me/Ella_DMME" target="_blank" rel="noopener">@Ella_DMME</a>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Check-in: 2:00 PM | Check-out: 12:00 PM</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">
+        © <span class="footer-year"></span> Grand Horizon Hotel. All rights reserved.
+      </p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-disclaimer">
+    ⚠️ This is a demo website. All prices, images, and information are placeholders pending confirmation from the hotel owner.
+  </div>
+</footer>
+
+<!-- WhatsApp Float Button -->
+<div class="whatsapp-float">
+  <!-- UPDATE: Replace 1234567890 with real WhatsApp number -->
+  <a href="https://wa.me/251956037886?text=Hello%2C%20I%20would%20like%20to%20make%20a%20reservation%20at%20Grand%20Horizon%20Hotel."
+     target="_blank" rel="noopener" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+  </a>
+  <span class="whatsapp-tooltip">Chat with us!</span>
+</div>
+
+<!-- Back to Top -->
+<button class="back-to-top" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- Script -->
+<script src="js/script.js"></script>
+</body>
+</html>

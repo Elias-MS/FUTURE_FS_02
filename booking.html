@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Your Stay – Grand Horizon Hotel</title>
+  <meta name="description" content="Submit a booking inquiry at Grand Horizon Hotel. Choose your room, dates, and preferences. Our team will confirm availability within 24 hours." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='50' fill='%230d1b2a'/><text y='.9em' font-size='60' x='50%' text-anchor='middle' fill='%23c9a84c' font-family='Georgia'>G</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">GH</div>
+        <div class="logo-text">
+          <span class="logo-name">Grand Horizon</span>
+          <span class="logo-tagline">Luxury Hotel &amp; Resort</span>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms &amp; Suites</a>
+        <a href="about.html">About</a>
+        <a href="booking.html" class="active">Reservations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <span class="header-phone"><i class="fas fa-phone-alt" style="color:var(--gold);font-size:12px;"></i> +251 956 037 886</span>
+        <a href="booking.html" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Now</a>
+      </div>
+      <button class="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav">
+  <a href="index.html">Home</a>
+  <a href="rooms.html">Rooms &amp; Suites</a>
+  <a href="about.html">About Us</a>
+  <a href="booking.html">Reservations</a>
+  <a href="contact.html">Contact</a>
+  <a href="booking.html" class="btn btn-primary">Book Now</a>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-label="Reservations page banner">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1600&q=80');"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="container">
+    <div class="page-hero-content">
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Reservations</span>
+      </nav>
+      <h1 class="page-hero-title">Book Your Stay</h1>
+      <p style="color:rgba(255,255,255,0.75);font-size:15px;margin-top:12px;max-width:500px;">
+        Submit your inquiry and our reservations team will respond within 24 hours to confirm your stay.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING SECTION -->
+<section class="booking-section" aria-labelledby="booking-heading">
+  <div class="container">
+    <div class="booking-card">
+
+      <!-- Left Info Panel -->
+      <div class="booking-left">
+        <div class="booking-left-content">
+          <span class="section-label">Reservations</span>
+          <h2 class="section-title light" id="booking-heading" style="margin-bottom:16px;">
+            Tailored Stays Await
+          </h2>
+          <p style="color:rgba(255,255,255,0.65);font-size:14px;line-height:1.8;margin-bottom:0;">
+            Fill in your details and preferences. Our dedicated team will personally review your
+            request and contact you to confirm availability, pricing, and any special arrangements.
+          </p>
+
+          <div class="booking-features">
+            <div class="booking-feature">
+              <div class="booking-feature-icon"><i class="fas fa-clock"></i></div>
+              <div class="booking-feature-text">
+                <strong>24-Hour Response</strong>
+                <span>We reply to all inquiries within 24 hours</span>
+              </div>
+            </div>
+            <div class="booking-feature">
+              <div class="booking-feature-icon"><i class="fas fa-shield-alt"></i></div>
+              <div class="booking-feature-text">
+                <strong>Secure &amp; Private</strong>
+                <span>Your information is kept confidential</span>
+              </div>
+            </div>
+            <div class="booking-feature">
+              <div class="booking-feature-icon"><i class="fas fa-tags"></i></div>
+              <div class="booking-feature-text">
+                <strong>Best Available Rate</strong>
+                <span>Direct bookings get priority treatment</span>
+              </div>
+            </div>
+            <div class="booking-feature">
+              <div class="booking-feature-icon"><i class="fas fa-concierge-bell"></i></div>
+              <div class="booking-feature-text">
+                <strong>Personal Service</strong>
+                <span>A real person handles every inquiry</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:40px;padding-top:32px;border-top:1px solid rgba(255,255,255,0.1);">
+            <p style="font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:12px;">Or contact us directly</p>
+            <a href="tel:+251956037886" style="display:flex;align-items:center;gap:10px;color:var(--gold);font-size:14px;margin-bottom:10px;">
+              <i class="fas fa-phone"></i> +251 956 037 886
+            </a>
+            <a href="https://wa.me/251956037886" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;color:#25D366;font-size:14px;">
+              <i class="fab fa-whatsapp"></i> WhatsApp Us
+            </a>
+            <a href="https://t.me/Ella_DMME" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;color:#29a8eb;font-size:14px;margin-top:10px;">
+              <i class="fab fa-telegram-plane"></i> Telegram: @Ella_DMME
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Form -->
+      <div class="booking-right">
+        <div class="booking-disclaimer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
+          <span>
+            <strong>Inquiry System Only:</strong> Submitting this form does not confirm a reservation.
+            Our team will contact you to confirm availability, pricing, and to finalise your booking.
+          </span>
+        </div>
+
+        <!-- Submit method toggle -->
+        <div style="display:flex;gap:12px;margin-bottom:28px;flex-wrap:wrap;">
+          <button type="button" data-submit-method="whatsapp" class="btn btn-primary active" style="font-size:10px;padding:10px 20px;gap:8px;">
+            <i class="fab fa-whatsapp"></i> Send via WhatsApp
+          </button>
+          <button type="button" data-submit-method="email" class="btn btn-outline-dark" style="font-size:10px;padding:10px 20px;gap:8px;">
+            <i class="fas fa-envelope"></i> Send via Email
+          </button>
+        </div>
+
+        <form id="booking-form" data-method="whatsapp" novalidate>
+          <div class="form-grid">
+
+            <!-- Guest Name -->
+            <div class="form-group">
+              <label class="form-label" for="guest-name">Full Name <span class="required">*</span></label>
+              <input type="text" id="guest-name" class="form-input" placeholder="John Smith" autocomplete="name" required />
+              <span class="error-msg"></span>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+              <label class="form-label" for="guest-email">Email Address <span class="required">*</span></label>
+              <input type="email" id="guest-email" class="form-input" placeholder="john@example.com" autocomplete="email" required />
+              <span class="error-msg"></span>
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+              <label class="form-label" for="guest-phone">Phone Number <span class="required">*</span></label>
+              <input type="tel" id="guest-phone" class="form-input" placeholder="+251 956 037 886" autocomplete="tel" required />
+              <span class="error-msg"></span>
+            </div>
+
+            <!-- Room Type -->
+            <div class="form-group">
+              <label class="form-label" for="room-type">Room Type <span class="required">*</span></label>
+              <select id="room-type" class="form-select" required>
+                <option value="">— Select a Room —</option>
+                <option value="standard">Standard Room ($120/night – Demo)</option>
+                <option value="deluxe">Deluxe Room ($180/night – Demo)</option>
+                <option value="executive">Executive Suite ($320/night – Demo)</option>
+                <option value="family">Family Room ($250/night – Demo)</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+
+            <!-- Check-in -->
+            <div class="form-group">
+              <label class="form-label" for="checkin">Check-in Date <span class="required">*</span></label>
+              <input type="date" id="checkin" class="form-input" required />
+              <span class="error-msg"></span>
+            </div>
+
+            <!-- Check-out -->
+            <div class="form-group">
+              <label class="form-label" for="checkout">Check-out Date <span class="required">*</span></label>
+              <input type="date" id="checkout" class="form-input" required />
+              <span class="error-msg"></span>
+            </div>
+
+            <!-- Guests -->
+            <div class="form-group">
+              <label class="form-label" for="num-guests">Number of Guests <span class="required">*</span></label>
+              <input type="number" id="num-guests" class="form-input" placeholder="2" min="1" max="20" required />
+              <span class="error-msg"></span>
+            </div>
+
+            <!-- Nationality -->
+            <div class="form-group">
+              <label class="form-label" for="nationality">Country / Nationality</label>
+              <input type="text" id="nationality" class="form-input" placeholder="e.g. United States" autocomplete="country-name" />
+            </div>
+
+            <!-- Special Requests -->
+            <div class="form-group full">
+              <label class="form-label" for="special-requests">Special Requests</label>
+              <textarea id="special-requests" class="form-textarea" placeholder="Early check-in, dietary requirements, celebration setup, accessibility needs, etc."></textarea>
+            </div>
+
+            <!-- How did you hear about us -->
+            <div class="form-group full">
+              <label class="form-label" for="referral">How did you hear about us?</label>
+              <select id="referral" class="form-select">
+                <option value="">— Select —</option>
+                <option value="google">Google Search</option>
+                <option value="social">Social Media</option>
+                <option value="referral">Friend / Family Referral</option>
+                <option value="tripadvisor">TripAdvisor</option>
+                <option value="repeat">Returning Guest</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <!-- Alerts -->
+            <div class="form-alert form-alert-success" role="alert">
+              <i class="fas fa-check-circle"></i>
+              <div>
+                <strong>Inquiry submitted!</strong>
+                <p>Your booking inquiry has been forwarded to our reservations team. We will contact you within 24 hours. <em>Please note: this is an inquiry only — your room is not yet confirmed.</em></p>
+              </div>
+            </div>
+            <div class="form-alert form-alert-error" role="alert">
+              <i class="fas fa-exclamation-circle"></i>
+              <div>
+                <strong>Something went wrong.</strong>
+                <p>Please check the form and try again, or contact us directly by phone or WhatsApp.</p>
+              </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" style="padding:16px 40px;">
+                <i class="fas fa-paper-plane"></i> Submit Inquiry
+              </button>
+              <button type="reset" class="btn btn-outline-dark" style="padding:16px 24px;">
+                Clear Form
+              </button>
+            </div>
+            <p class="form-privacy">
+              🔒 Your information is kept private and will only be used to process your booking inquiry.
+              <a href="#">Privacy Policy</a>
+            </p>
+
+          </div><!-- /.form-grid -->
+        </form>
+      </div><!-- /.booking-right -->
+    </div><!-- /.booking-card -->
+  </div>
+</section>
+
+<!-- ASSURANCE SECTION -->
+<section style="padding:80px 0;background:var(--off-white);" aria-label="Why book direct">
+  <div class="container">
+    <div class="text-center mb-40 fade-up">
+      <span class="section-label">Why Book Direct</span>
+      <h2 class="section-title">The Grand Horizon Promise</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:24px;">
+      <div style="text-align:center;padding:32px 24px;" class="fade-up">
+        <div style="font-size:2.4rem;margin-bottom:16px;">🏆</div>
+        <h3 style="font-family:var(--font-serif);font-size:1.2rem;color:var(--navy);margin-bottom:8px;">Best Available Rate</h3>
+        <p style="font-size:13px;color:var(--text-mid);">Direct inquiries receive priority and the most competitive pricing.</p>
+      </div>
+      <div style="text-align:center;padding:32px 24px;" class="fade-up delay-1">
+        <div style="font-size:2.4rem;margin-bottom:16px;">🎁</div>
+        <h3 style="font-family:var(--font-serif);font-size:1.2rem;color:var(--navy);margin-bottom:8px;">Special Arrangements</h3>
+        <p style="font-size:13px;color:var(--text-mid);">Celebrate an occasion? We'll help make it truly memorable.</p>
+      </div>
+      <div style="text-align:center;padding:32px 24px;" class="fade-up delay-2">
+        <div style="font-size:2.4rem;margin-bottom:16px;">🤝</div>
+        <h3 style="font-family:var(--font-serif);font-size:1.2rem;color:var(--navy);margin-bottom:8px;">Personal Service</h3>
+        <p style="font-size:13px;color:var(--text-mid);">A real team member handles every inquiry with care and attention.</p>
+      </div>
+      <div style="text-align:center;padding:32px 24px;" class="fade-up delay-3">
+        <div style="font-size:2.4rem;margin-bottom:16px;">🔒</div>
+        <h3 style="font-family:var(--font-serif);font-size:1.2rem;color:var(--navy);margin-bottom:8px;">Flexible Policies</h3>
+        <p style="font-size:13px;color:var(--text-mid);">We work with you to accommodate changes when life happens.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div>
+          <span class="footer-logo-name">Grand Horizon Hotel</span>
+          <span class="footer-logo-tag">Luxury Hotel &amp; Resort</span>
+        </div>
+        <p class="footer-brand-desc">Where every stay becomes a cherished memory.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="footer-social" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Rooms</h4>
+        <ul class="footer-links">
+          <li><a href="rooms.html#standard">Standard Room</a></li>
+          <li><a href="rooms.html#deluxe">Deluxe Room</a></li>
+          <li><a href="rooms.html#executive">Executive Suite</a></li>
+          <li><a href="rooms.html#family">Family Room</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Contact</h4>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item"><i class="fas fa-phone"></i><a href="tel:+251956037886">+251 956 037 886</a></li>
+          <li class="footer-contact-item"><i class="fas fa-envelope"></i><a href="mailto:eliasshumuyeela@gmail.com">eliasshumuyeela@gmail.com</a></li>
+          <li class="footer-contact-item"><i class="fab fa-whatsapp"></i><a href="https://wa.me/251956037886" target="_blank">WhatsApp Us</a></li>
+          <li class="footer-contact-item"><i class="fab fa-telegram-plane"></i><a href="https://t.me/Ella_DMME" target="_blank" rel="noopener">@Ella_DMME</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© <span class="footer-year"></span> Grand Horizon Hotel. All rights reserved.</p>
+      <div class="footer-legal"><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a></div>
+    </div>
+  </div>
+  <div class="footer-disclaimer">⚠️ Demo website — inquiry system only. Rooms are not confirmed until the hotel team responds.</div>
+</footer>
+
+<div class="whatsapp-float">
+  <a href="https://wa.me/251956037886" target="_blank" rel="noopener" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="white"/></svg>
+  </a>
+  <span class="whatsapp-tooltip">Chat with us!</span>
+</div>
+<button class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
